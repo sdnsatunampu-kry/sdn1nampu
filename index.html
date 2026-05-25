@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SD NEGERI 1 NAMPU | Kab. Grobogan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1e3a8a; /* Biru tua */
+            --secondary: #3b82f6; /* Biru cerah */
+        }
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(30, 58, 138, 0.8), rgba(30, 58, 138, 0.8)), 
+                        url('https://source.unsplash.com/random/1920x1080/?elementary-school') center/cover;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .navbar {
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(10px);
+        }
+        .logo-school {
+            max-height: 70px;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            color: var(--primary);
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 4px;
+            background: var(--secondary);
+            bottom: -10px;
+            left: 20%;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <img src="https://i.imgur.com/YourLogoLink.png" alt="Logo SD N 1 Nampu" class="logo-school me-2">
+                <span>SD NEGERI 1 NAMPU</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ppdb">PPDB</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portal">Portal Siswa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero text-center">
+        <div class="container">
+            <img src="https://i.imgur.com/YourLogoLink.png" alt="Logo" class="mb-4" style="max-height: 180px;">
+            <h1 class="display-4 fw-bold">SD NEGERI 1 NAMPU</h1>
+            <p class="lead mb-4">Kabupaten Grobogan • NPSN: 20314034</p>
+            <p class="fs-5">"Mencerdaskan Anak Bangsa dengan Iman, Ilmu, dan Akhlak Mulia"</p>
+            <a href="#ppdb" class="btn btn-light btn-lg me-3">Daftar PPDB Online</a>
+            <a href="#portal" class="btn btn-outline-light btn-lg">Login Portal Siswa</a>
+        </div>
+    </section>
+
+    <!-- Tentang Sekolah -->
+    <section id="tentang" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Tentang Kami</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://source.unsplash.com/random/800x600/?elementary-school" class="img-fluid rounded shadow" alt="Sekolah">
+                </div>
+                <div class="col-lg-6">
+                    <h4>Visi</h4>
+                    <p class="lead">Menjadi sekolah dasar unggulan yang melahirkan generasi beriman, berilmu, dan berakhlak mulia.</p>
+                    <h4>Misi</h4>
+                    <ul>
+                        <li>Menyelenggarakan pendidikan yang berkualitas dan merata</li>
+                        <li>Membentuk karakter siswa yang berbudi luhur</li>
+                        <li>Mengembangkan potensi siswa secara optimal</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Unggulan -->
+    <section id="program" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Program Unggulan</h2>
+            <div class="row g-4">
+                <div class="col-md-4"><div class="card h-100 card-hover"><div class="card-body text-center"><i class="fas fa-book fa-3x text-primary mb-3"></i><h5>Kurikulum Merdeka</h5></div></div></div>
+                <div class="col-md-4"><div class="card h-100 card-hover"><div class="card-body text-center"><i class="fas fa-pray fa-3x text-primary mb-3"></i><h5>Pendidikan Agama</h5></div></div></div>
+                <div class="col-md-4"><div class="card h-100 card-hover"><div class="card-body text-center"><i class="fas fa-laptop fa-3x text-primary mb-3"></i><h5>Digital Learning</h5></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PPDB Online -->
+    <section id="ppdb" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">PPDB Online 2026</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow">
+                        <div class="card-body text-center p-5">
+                            <h3>Pendaftaran Peserta Didik Baru</h3>
+                            <p class="lead">Tahun Ajaran 2026/2027</p>
+                            <div class="my-4">
+                                <a href="#" class="btn btn-primary btn-lg px-5">Daftar Sekarang</a>
+                            </div>
+                            <small class="text-muted">Pendaftaran dibuka mulai 1 Juni 2026</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portal Siswa -->
+    <section id="portal" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Portal Siswa & Guru</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card card-hover">
+                        <div class="card-body text-center">
+                            <i class="fas fa-user-graduate fa-4x text-primary mb-3"></i>
+                            <h4>Portal Siswa</h4>
+                            <p>Nilai, Absensi, Jadwal Pelajaran, Tugas</p>
+                            <a href="#" class="btn btn-primary">Login Siswa</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card card-hover">
+                        <div class="card-body text-center">
+                            <i class="fas fa-chalkboard-teacher fa-4x text-primary mb-3"></i>
+                            <h4>Portal Guru</h4>
+                            <p>Input Nilai, RPP, Absensi, Informasi</p>
+                            <a href="#" class="btn btn-primary">Login Guru</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Galeri Sekolah</h2>
+            <div class="row g-3">
+                <div class="col-md-4"><img src="https://source.unsplash.com/random/600x400/?classroom" class="img-fluid rounded" alt=""></div>
+                <div class="col-md-4"><img src="https://source.unsplash.com/random/600x400/?kids" class="img-fluid rounded" alt=""></div>
+                <div class="col-md-4"><img src="https://source.unsplash.com/random/600x400/?schoolyard" class="img-fluid rounded" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Kontak Kami</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <p><strong>Alamat:</strong> Jl. Nampu, Kec. Nampu, Kab. Grobogan, Jawa Tengah</p>
+                    <p><strong>Telepon:</strong> (0291) XXXXXXX</p>
+                    <p><strong>Email:</strong> sdn1nampu@gmail.com</p>
+                </div>
+                <div class="col-lg-6">
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Nama">
+                        <input type="email" class="form-control mb-3" placeholder="Email">
+                        <textarea class="form-control mb-3" rows="4" placeholder="Pesan"></textarea>
+                        <button class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <p>&copy; 2026 SD NEGERI 1 NAMPU - Kabupaten Grobogan</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
